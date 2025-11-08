@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>ScrollMagic Animations Demo</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- GSAP 2 (под ScrollMagic) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/2.1.3/TweenMax.min.js"></script>
+
+  <!-- ScrollMagic -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.8/ScrollMagic.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.8/plugins/animation.gsap.min.js"></script>
+  <!-- Индикаторы (только для отладки, можно отключить позже) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.8/plugins/debug.addIndicators.min.js"></script>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <h1>ScrollMagic ✨</h1>
+      <p>Блоки появляются и оживают прямо во время прокрутки.</p>
+      <span class="hint">Листай вниз 👇</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="sm-section">
+      <div class="sm-box from-left">
+        <h2>Сцена 1</h2>
+        <p>Элемент выезжает слева, когда достигает нужной позиции на экране.</p>
+      </div>
+    </section>
+
+    <section class="sm-section">
+      <div class="sm-box from-right">
+        <h2>Сцена 2</h2>
+        <p>Этот блок “прилетает” справа. Всё привязано к скроллу.</p>
+      </div>
+    </section>
+
+    <section class="sm-section">
+      <div class="sm-box from-bottom">
+        <h2>Сцена 3</h2>
+        <p>Плавное появление снизу. Можно использовать для карточек, текста, баннеров.</p>
+      </div>
+    </section>
+
+    <section class="sm-section sm-highlight">
+      <div class="sm-box fade-in">
+        <h2>Комбо-эффект</h2>
+        <p>ScrollMagic отлично работает вместе с GSAP. Ты можешь цеплять любые анимации к сценам.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Демо сделано Мариной для практики ScrollMagic 🎩</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

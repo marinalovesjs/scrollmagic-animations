@@ -1,0 +1,96 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #020817;
+  color: #e5e7eb;
+}
+
+/* HERO */
+
+.hero {
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at top, #111827, #020817);
+}
+
+.hero-inner {
+  text-align: center;
+}
+
+.hero h1 {
+  margin: 0 0 10px;
+  font-size: 40px;
+}
+
+.hero p {
+  margin: 0 0 6px;
+  color: #9ca3af;
+}
+
+.hint {
+  font-size: 14px;
+  color: #60a5fa;
+}
+
+/* Секции */
+
+.sm-section {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 16px;
+}
+
+.sm-highlight {
+  background: #030712;
+}
+
+.sm-box {
+  max-width: 700px;
+  padding: 26px 26px 22px;
+  border-radius: 16px;
+  background: #111827;
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.8);
+  border: 1px solid rgba(148, 163, 253, 0.25);
+  opacity: 0;            /* старт: невидимы */
+  transform: translateY(40px);
+}
+
+.sm-box h2 {
+  margin: 0 0 10px;
+  font-size: 26px;
+}
+
+.sm-box p {
+  margin: 0;
+  color: #9ca3af;
+}
+
+/* Варианты направлений (для красивых начальных позиций) */
+
+.from-left {
+  transform: translateX(-80px);
+}
+
+.from-right {
+  transform: translateX(80px);
+}
+
+.from-bottom {
+  transform: translateY(80px);
+}
+
+.footer {
+  padding: 20px 16px 30px;
+  text-align: center;
+  font-size: 12px;
+  color: #6b7280;
+  border-top: 1px solid #111827;
+}
